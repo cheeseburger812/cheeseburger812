@@ -21,8 +21,3 @@ I enjoy building digital experiences, exploring new technologies, and turning id
   <i>Building. Learning. Improving.</i>
 </p>
 
-<p align="center">
-  <a href="https://github.com/alexandr169">
-    <img src="https://img.shields.io/badge/GitHub-alexandr169-161B22?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
