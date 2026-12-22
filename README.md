@@ -1,16 +1,28 @@
-## Hi there 👋
+# Alexandr
 
-<!--
-**cheeseburger812/cheeseburger812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer · Creative Thinker · Tech Enthusiast**
 
-Here are some ideas to get you started:
+I enjoy building digital experiences, exploring new technologies, and turning ideas into working projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+- Interested in software development and web technologies.
+- Exploring Python and JavaScript.
+- Building personal projects and experimenting with new ideas.
+- Always learning something new.
+
+
+
+---
+
+<p align="center">
+  <i>Building. Learning. Improving.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/alexandr169">
+    <img src="https://img.shields.io/badge/GitHub-alexandr169-161B22?style=flat-square&logo=github&logoColor=white" />
+  </a>
+</p>
